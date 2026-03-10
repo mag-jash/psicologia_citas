@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Centro de Psicología</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Centro de Atención Psicológica</h1>
+
+<!-- INICIO -->
+<div id="inicio">
+
+<p>Bienvenido al sistema de citas psicológicas</p>
+
+<button onclick="mostrarLogin()">Iniciar Sesión</button>
+
+<button onclick="mostrarRegistro()">Registrarse</button>
+
+</div>
+
+
+<!-- LOGIN -->
+<div id="login" class="oculto">
+
+<h2>Iniciar Sesión</h2>
+
+<input type="email" id="loginCorreo" placeholder="Correo">
+<input type="password" id="loginPass" placeholder="Contraseña">
+
+<button onclick="login()">Entrar</button>
+
+<button onclick="volverInicio()">Volver</button>
+
+</div>
+
+
+<!-- REGISTRO -->
+<div id="registro" class="oculto">
+
+<h2>Registro</h2>
+
+<input type="text" id="regNombre" placeholder="Nombre">
+<input type="email" id="regCorreo" placeholder="Correo">
+<input type="password" id="regPass" placeholder="Contraseña">
+
+<button onclick="registrar()">Registrar</button>
+
+<button onclick="volverInicio()">Volver</button>
+
+</div>
+
+
+<!-- SISTEMA -->
+<div id="sistema" class="oculto">
+
+<h2 id="bienvenida"></h2>
+
+<h3>Agendar Cita</h3>
+
+<input type="date" id="fecha">
+<input type="time" id="hora">
+<textarea id="motivo" placeholder="Motivo de la consulta"></textarea>
+
+<button onclick="agendarCita()">Agendar</button>
+
+<h3>Mis Citas</h3>
+
+<ul id="listaCitas"></ul>
+
+<button class="cerrar" onclick="cerrarSesion()">Cerrar Sesión</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
